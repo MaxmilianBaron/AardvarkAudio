@@ -1,0 +1,6 @@
+# Source and build configuration (GitHub Linguist).
+*.cpp linguist-language=C++ linguist-detectable -linguist-documentation
+CMakeLists.txt linguist-language=CMake linguist-detectable -linguist-documentation
+/cmake/*.cmake.in linguist-language=CMake linguist-detectable -linguist-documentation
+*.h linguist-language=C++ linguist-detectable -linguist-documentation
+/.github/workflows/*.yml linguist-language=YAML linguist-detectable -linguist-documentation
